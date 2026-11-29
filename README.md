@@ -1,4 +1,4 @@
-# pc-guard 🛡️
+# pc-guard 
 
 Auditoría de seguridad rápida y de **solo lectura** para Windows. No modifica nada en tu sistema: solo revisa y te dice qué mejorar.
 
